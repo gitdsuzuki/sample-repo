@@ -115,4 +115,13 @@ Changes not staged for commit:
         modified:   README.md
 
 daichi@ubuntu:sample-repo$
+
+$ git add .
+
+```
+
+# commit
+
+```sh
+
 ```
